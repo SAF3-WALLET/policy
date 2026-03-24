@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — saf3</title>
+  <meta name="description" content="Get help with the saf3 wallet Chrome extension. Report bugs, ask questions, or request features.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2300E676'/><text x='16' y='22' text-anchor='middle' font-size='16' font-family='system-ui' font-weight='bold' fill='white'>S3</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">saf3</a>
+      <div class="nav-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="content">
+    <h1>Support</h1>
+    <p class="lead">Need help with saf3? We're here for you.</p>
+
+    <!-- Report -->
+    <h2>Report a Bug or Request a Feature</h2>
+    <p>The fastest way to get help is through our GitHub repository. Open an issue and our team will respond as quickly as possible.</p>
+    <p><a href="https://github.com/g3m-ecosystem/saf3/issues" style="display: inline-flex; align-items: center; gap: 8px; background: var(--green); color: #000; font-weight: 600; font-size: 14px; padding: 10px 20px; border-radius: 10px; transition: background 0.2s, transform 0.15s;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+      Open an Issue on GitHub
+    </a></p>
+
+    <!-- FAQ -->
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>How do I back up my wallet?</h3>
+    <p>During wallet creation, saf3 displays your 12-word seed phrase. Write it down on paper and store it in a safe location. You can also view your seed phrase later in Settings &gt; Security &gt; Show Recovery Phrase. Never store your seed phrase digitally or share it with anyone.</p>
+
+    <h3>I lost my seed phrase. Can you recover my wallet?</h3>
+    <p>No. saf3 is a self-custody wallet, which means only you have access to your keys. We do not store your seed phrase on any server and cannot recover it. If your seed phrase is lost, your wallet and funds are permanently inaccessible.</p>
+
+    <h3>Is saf3 free?</h3>
+    <p>Yes. saf3 is completely free to install and use. There are no subscription fees, premium tiers, or in-app purchases. Standard blockchain gas fees still apply to on-chain transactions.</p>
+
+    <h3>Which blockchain does saf3 support?</h3>
+    <p>saf3 is built exclusively for <strong>Abstract</strong>, a zkSync-based Layer 2 blockchain (Chain ID: 2741). It does not support Ethereum mainnet, other L2s, or alternative chains.</p>
+
+    <h3>How do swaps work?</h3>
+    <p>saf3 aggregates quotes from multiple decentralized exchanges on Abstract to find the best available rate. Swaps are executed on-chain through third-party smart contracts. You review and approve every transaction before it is submitted.</p>
+
+    <h3>Why does saf3 need permission to access all websites?</h3>
+    <p>The content script permission allows saf3 to inject a Web3 wallet provider into web pages, which is how dApps communicate with your wallet. The content script <strong>only</strong> handles wallet connection requests — it does not read, track, or collect any page content or browsing data.</p>
+
+    <h3>What happens if I uninstall saf3?</h3>
+    <p>Uninstalling removes all locally stored data including your encrypted vault, cached data, and preferences. If you have your seed phrase backed up, you can reinstall saf3 and restore your wallet at any time.</p>
+
+    <!-- Security -->
+    <h2>Security Concerns</h2>
+    <p>If you discover a security vulnerability in saf3, please report it responsibly through our GitHub repository. Do not disclose security issues publicly until they have been addressed.</p>
+
+    <div class="info-box">
+      <strong>Warning:</strong> saf3 will never ask for your seed phrase outside of the extension. Never enter your seed phrase on any website, form, or message. If anyone asks for your seed phrase, it is a scam.
+    </div>
+
+    <p style="margin-top: 48px; font-size: 13px; color: var(--text-secondary);">Last updated: March 23, 2026</p>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </div>
+    <p>&copy; 2026 saf3. Built by g3m.</p>
+  </footer>
+
+</body>
+</html>
